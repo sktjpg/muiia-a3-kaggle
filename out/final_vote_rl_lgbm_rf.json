@@ -1,0 +1,24 @@
+{
+ "model": "vote_rl_lgbm_rf",
+ "oof_f1": 0.6003,
+ "oof_thresholds": [
+  0.309,
+  0.318,
+  0.327,
+  0.318,
+  0.287
+ ],
+ "confusion": [
+  [
+   5680,
+   690
+  ],
+  [
+   635,
+   995
+  ]
+ ],
+ "final_threshold": 0.311,
+ "test_positive_rate": 0.213,
+ "train_positive_rate": 0.2037
+}

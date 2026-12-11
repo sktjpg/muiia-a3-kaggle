@@ -1,0 +1,4 @@
+LGBM ajustado (búsqueda anidada) 0.6031 0.0325 0.585 0.629 0.8579 0.299 107.0
+Votación suave RL + LGBM + RF 0.6008 0.0171 0.589 0.615 0.8529 0.309 124.0
+Votación suave LGBM + XGB + RF 0.5987 0.0211 0.583 0.618 0.8536 0.312 128.0
+{'clf__subsample': 0.8, 'clf__reg_lambda': 0.0, 'clf__num_leaves': 15, 'clf__n_estimators': 300, 'clf__min_child_samples': 10, 'clf__learning_rate': 0.02, 'clf__colsample_bytree': 0.6} 0.2936751543539083

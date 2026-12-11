@@ -1,0 +1,7 @@
+variable,faltan_train,pct_train,pct_test,tasa_baja_si_falta,tasa_baja_si_no,p_chi2_vs_Exited,p_chi2_vs_Geography
+CreditScore,1641,20.5,20.7,0.211,0.202,0.404,0.023
+Balance,1615,20.2,20.0,0.223,0.199,0.035,0.0
+NumOfProducts,976,12.2,12.2,0.221,0.201,0.158,0.0
+HasCrCard,375,4.7,4.7,0.229,0.202,0.232,0.288
+EstimatedSalary,832,10.4,10.0,0.198,0.204,0.715,0.465
+Surname,409,5.1,4.5,0.21,0.203,0.785,0.192

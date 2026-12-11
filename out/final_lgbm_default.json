@@ -1,0 +1,30 @@
+{
+ "model": "lgbm_default",
+ "oof_f1": 0.607,
+ "oof_f1_at_0.5": 0.5755,
+ "oof_f1_at_0.25_0.45": [
+  0.6019,
+  0.6022,
+  0.5949
+ ],
+ "oof_thresholds": [
+  0.309,
+  0.301,
+  0.292,
+  0.26,
+  0.301
+ ],
+ "confusion": [
+  [
+   5579,
+   791
+  ],
+  [
+   575,
+   1055
+  ]
+ ],
+ "final_threshold": 0.282,
+ "test_positive_rate": 0.2305,
+ "train_positive_rate": 0.2037
+}

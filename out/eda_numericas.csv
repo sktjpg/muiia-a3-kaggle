@@ -1,0 +1,6 @@
+variable,media_baja,media_sigue,spearman_con_Exited,p_mann_whitney,atipicos_IQR,asimetria
+CreditScore,656.8,662.4,-0.021,1.0e-01,11,-0.12
+Age,44.8,37.4,0.324,1.1e-184,276,1.01
+Tenure,4.9,5.0,-0.023,3.7e-02,0,0.01
+Balance,92209.3,73135.9,0.116,1.8e-20,0,-0.15
+EstimatedSalary,101400.8,99712.0,0.012,3.2e-01,0,0.0

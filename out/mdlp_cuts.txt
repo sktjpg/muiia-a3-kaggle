@@ -1,0 +1,5 @@
+CreditScore: 1 cortes [403.0] | tasa y n por tramo [{'mean': 1.0, 'count': 12}, {'mean': 0.2, 'count': 6347}]
+Age: 5 cortes [38.5, 42.5, 46.5, 65.5, 74.5] | tasa y n por tramo [{'mean': 0.093, 'count': 4444}, {'mean': 0.204, 'count': 1252}, {'mean': 0.332, 'count': 793}, {'mean': 0.51, 'count': 1313}, {'mean': 0.179, 'count': 151}, {'mean': 0.0, 'count': 47}]
+Tenure: 0 cortes [] | tasa y n por tramo [{'mean': 0.204, 'count': 8000}]
+Balance: 1 cortes [1884.3] | tasa y n por tramo [{'mean': 0.133, 'count': 2283}, {'mean': 0.235, 'count': 4102}]
+EstimatedSalary: 0 cortes [] | tasa y n por tramo [{'mean': 0.204, 'count': 7168}]

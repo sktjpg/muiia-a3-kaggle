@@ -1,0 +1,4 @@
+modelo,F1,F1_sd,precision,recall,AUC,umbral,segundos
+LGBM ajustado (búsqueda anidada),0.6031,0.0325,0.585,0.629,0.8579,0.299,107.0
+Votación suave RL + LGBM + RF,0.6008,0.0171,0.589,0.615,0.8529,0.309,124.0
+Votación suave LGBM + XGB + RF,0.5987,0.0211,0.583,0.618,0.8536,0.312,128.0

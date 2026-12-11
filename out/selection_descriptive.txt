@@ -1,0 +1,3 @@
+SFS forward (todo train, solo descriptivo): Age, IsActiveMember, NumOfProducts, Female, Products_2, AgeSq, GermanyXAge, InactiveOld
+MI top10 (todo train, solo descriptivo): Age, Balance, NumOfProducts, Products_1, Products_2, Products_3, ActiveXAge, GermanyXAge, TenureByAge, InactiveOld
+L1 C=0.01 coef != 0: Age=+0.43, IsActiveMember=-0.11, Female=+0.16, Products_2=-0.54, Products_3=+0.28, Products_4=+0.14, AgeSq=-0.17, GermanyXAge=+0.27, InactiveOld=+0.41
