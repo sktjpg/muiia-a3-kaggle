@@ -131,25 +131,31 @@ def figure_numeric(train):
     plt.close(fig)
 
 
+SHORT = {"CreditScore": "CreditScore", "Age": "Age", "Tenure": "Tenure", "Balance": "Balance", "NumOfProducts": "Products",
+         "HasCrCard": "CrCard", "IsActiveMember": "Active", "EstimatedSalary": "Salary", TARGET: "Exited"}
+
+
 def figure_interactions(train):
-    fig, axes = plt.subplots(1, 3, figsize=(11, 2.8))
+    fig, axes = plt.subplots(1, 3, figsize=(11, 3.1), gridspec_kw={"width_ratios": [1.15, 0.7, 1.35]})
     age_bins = pd.cut(train["Age"], [17, 30, 40, 50, 60, 100], labels=["18-30", "31-40", "41-50", "51-60", ">60"])
     pivot = train.assign(edad=age_bins).pivot_table(index="IsActiveMember", columns="edad", values=TARGET, aggfunc="mean", observed=True)
-    sns.heatmap(pivot, annot=True, fmt=".2f", cmap="Reds", cbar=False, ax=axes[0], annot_kws={"size": 7})
-    axes[0].set_title("Tasa de baja: actividad x edad", fontsize=9)
-    axes[0].tick_params(labelsize=7)
-    axes[0].set_xlabel("edad", fontsize=8)
-    axes[0].set_ylabel("miembro activo", fontsize=8)
+    sns.heatmap(pivot, annot=True, fmt=".2f", cmap="Reds", cbar=False, ax=axes[0], annot_kws={"size": 9})
+    axes[0].set_title("Tasa de baja: actividad x edad", fontsize=10)
+    axes[0].tick_params(labelsize=8.5)
+    axes[0].set_xlabel("edad", fontsize=9)
+    axes[0].set_ylabel("miembro activo", fontsize=9)
     sub = train.dropna(subset=["Balance"])
     zero = pd.crosstab(sub["Geography"], sub["Balance"] == 0, normalize="index")[True]
     axes[1].bar(zero.index, zero.values, color=STAY)
-    axes[1].set_title("Proporción con saldo 0 por país", fontsize=9)
-    axes[1].tick_params(labelsize=7)
-    num = train[["CreditScore", "Age", "Tenure", "Balance", "NumOfProducts", "HasCrCard", "IsActiveMember", "EstimatedSalary", TARGET]]
+    axes[1].set_title("Proporción con saldo 0 por país", fontsize=10)
+    axes[1].tick_params(labelsize=8.5)
+    num = train[list(SHORT)].rename(columns=SHORT)
     corr = num.corr(method="spearman")
-    sns.heatmap(corr, cmap="RdBu_r", center=0, vmin=-1, vmax=1, ax=axes[2], cbar=False, annot=True, fmt=".2f", annot_kws={"size": 4.5})
-    axes[2].set_title("Correlación de Spearman", fontsize=9)
-    axes[2].tick_params(labelsize=6)
+    mask = np.triu(np.ones_like(corr, dtype=bool), k=1)
+    sns.heatmap(corr, mask=mask, cmap="RdBu_r", center=0, vmin=-1, vmax=1, ax=axes[2], cbar=False, annot=True, fmt=".2f",
+                annot_kws={"size": 8})
+    axes[2].set_title("Correlación de Spearman", fontsize=10)
+    axes[2].tick_params(labelsize=8.5)
     fig.tight_layout()
     fig.savefig(FIGS / "fig3_interacciones.png", dpi=170)
     plt.close(fig)

@@ -10,6 +10,7 @@
 | LGBM | sin imputar (NaN nativo), originales | 0.603  |  0.0229 |       0.587 |    0.623 | 0.8527 |    0.313 |         31 |
 | LGBM | sin imputar + indicadores + nuevas   | 0.5986 |  0.0208 |       0.598 |    0.605 | 0.8493 |    0.325 |         35 |
 | LGBM | iterativa + indicadores + nuevas     | 0.5931 |  0.0207 |       0.591 |    0.6   | 0.848  |    0.323 |         40 |
+| XGB | sin imputar (NaN nativo), originales  | 0.6008 |  0.0239 |       0.583 |    0.623 | 0.8535 |    0.308 |         34 |
 | NB | gaussiano                              | 0.49   |  0.0193 |       0.404 |    0.625 | 0.7428 |    0.216 |         18 |
 | NB | igual amplitud 10                      | 0.5667 |  0.022  |       0.522 |    0.622 | 0.8293 |    0.232 |         22 |
 | NB | igual frecuencia 10                    | 0.5636 |  0.0177 |       0.52  |    0.619 | 0.8235 |    0.242 |         21 |

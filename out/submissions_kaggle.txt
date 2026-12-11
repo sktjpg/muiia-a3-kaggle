@@ -1,0 +1,5 @@
+     ref  fileName                        date                        description                                                             status                     publicScore  privateScore  
+--------  ------------------------------  --------------------------  ----------------------------------------------------------------------  -------------------------  -----------  ------------  
+58934463  submission_lgbm_tuned.csv       2026-11-26 07:35:57.440000  LightGBM ajustado (busqueda aleatoria, log-loss) + umbral F1            SubmissionStatus.COMPLETE  0.61478                    
+58934459  submission_vote_rl_lgbm_rf.csv  2026-11-26 07:35:54.460000  Votacion suave RL+LGBM+RF + umbral F1 por CV interna                    SubmissionStatus.COMPLETE  0.60317                    
+58934450  submission_final.csv            2026-11-26 07:35:48.277000  LightGBM (NaN nativo, variables originales) + umbral F1 por CV interna  SubmissionStatus.COMPLETE  0.61302                    
